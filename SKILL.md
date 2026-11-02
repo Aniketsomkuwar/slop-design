@@ -1,7 +1,7 @@
 ---
 name: slop-design
 description: Design reference contract of 245 AI slop anti-patterns across 18 categories (V/T/C/L/M/P/I/Q/X/A/D/S/R/B/F/DM/H/E) for AI agents to read BEFORE generating UI, paired with a construction workflow, motion/colour/type token tables, and a blocking pre-emit gate. Core objective — avoid low-effort AI-template tropes, boilerplate Bootstrap/SaaS defaults, and unstyled third-party widgets; every layout must feel deliberate, bespoke, and tailored to the actual product domain. Contains forbidden-pattern catalogs, a 5-stage design workflow, OKLCH colour rules, a motion budget table, replacement principles, a pre-emit checklist, a copy-paste activation prompt library, the H1-H18 luxury hospitality contract (canvas over card, editorial numerals and dot-leader price ledgers, jewel-dot dietary marks, video scrims, concierge dossier, architectural signature footer, graded third-party embeds, per-page archetypes, spatial-truth verification), and the E1-E58 source-code contract (React state and effects, data fetching, lifecycle and leaks, component architecture, TypeScript quality, markup and styling, security and privacy hygiene, performance, testing, and form ownership). Use before building or redesigning any UI, when writing React/Next.js/TypeScript source that should not read as generated, and always for luxury hospitality, Michelin-grade restaurant, or destination-venue work. Includes the 38-rule purpose gate with ENERGY/RHYTHM/MOTION dials and a PASS/FAIL delivery gate, plus copywriting, accessibility/mobile, app-screen and code-comment references.
-version: "3.6.0"
+version: "3.7.0"
 allowed-tools:
   - Read
   - Write

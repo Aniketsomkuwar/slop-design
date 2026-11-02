@@ -16,7 +16,7 @@ Eighteen categories, 245 patterns, each with an ID, a detection rule and a repla
 - **Domain:** luxury hospitality and fine dining (H1-H18), activated only when the target is a venue.
 - **Source:** engineering slop (E1-E58) - effects without cleanup, fetch races, secrets in the client bundle, `any` at the trust boundary, god components.
 
-The catalog says what not to build. `references/design-spec.md` says how to build: the five-stage workflow, motion/colour/type token tables, and the pre-emit gate. `references/rule-gate.md` adds the decision layer: 38 rules in three tiers, the ENERGY/RHYTHM/MOTION dials, a Design Read, and a four-block PASS/FAIL Delivery Gate.
+The catalog says what not to build. `references/design-spec.md` says how to build: the five-stage workflow, motion, colour, type, spacing and detail token tables, and the pre-emit gate. `references/rule-gate.md` adds the decision layer: 38 rules in three tiers, the ENERGY/RHYTHM/MOTION dials, a Design Read, and a four-block PASS/FAIL Delivery Gate.
 
 Alongside those, four specialised references cover the surfaces a landing-page catalog under-serves: copywriting with before/after rewrites, accessibility and mobile reflow (with a WCAG contrast checker), app and dashboard screens, and code comments.
 
@@ -92,6 +92,8 @@ v3.6.0 merges the antislop rule system (MIT, `miqdadbadjuber/anti-slop`) as four
 
 Third-party material remains under its own license. See [`LICENSE`](LICENSE) for this repository's terms.
 
+v3.7.0 adapts the five direction lines (Product, Character, World, Moments, Signature), the spacing and detail tokens, the copy-mechanics table, and the chart and stat-card rules from [`heydamir/unslop`](https://github.com/heydamir/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), licensed CC BY 4.0. The wording has been rewritten to fit this catalog, and the source's story-video pipeline and scripts are not included.
+
 ## Version
 
-3.6.0. The skill frontmatter is the source of truth.
+3.7.0. The skill frontmatter is the source of truth.

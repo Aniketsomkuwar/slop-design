@@ -24,14 +24,18 @@ Before proposing anything, decide and record:
 1. Is this brand-first or product-first?
 2. Who is the audience, in what context, on what device?
 3. What mood? Three specific adjectives, not "modern/clean/premium".
-4. Visual density and visual variance?
-5. Motion intensity: none / functional / expressive?
-6. What is the single visual idea this interface is remembered by?
-7. Which generic patterns are banned for this project?
+4. What world or material does the product belong to?
+5. Where are the one or two moments allowed to get rich?
+6. What is the one signature detail only this product would have?
+7. Visual density and visual variance?
+8. Motion intensity: none / functional / expressive?
+9. What is the single visual idea this interface is remembered by?
+10. Which generic patterns are banned for this project?
 
-Answer question 6 concretely. If the answer is "a card grid", the brief is unfinished.
+Answer question 9 concretely. If the answer is "a card grid", the brief is unfinished.
 
-Output the brief only, in the Stage 1 table format. Wait for approval.
+Output the brief in the Stage 1 table format, followed by the five direction lines
+(Product, Character, World, Moments, Signature). Wait for approval before writing code.
 ```
 
 Enforces: X6 (visual anchor), L2, L10, X5. The banned-list answer becomes the project's
