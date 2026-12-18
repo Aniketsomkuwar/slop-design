@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Slop Design — 245 anti-patterns to read before generating UI | Remostarts</title>
+  <meta name="description" content="Slop Design is the design contract for AI agents: 245 anti-patterns across 18 categories to read before generating UI, a five-stage workflow, and a gate that blocks delivery when a page reads as a template." />
+  <meta name="theme-color" content="#030a14" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="nav">
+      <div class="nav-inner">
+        <a class="brand" href="#top" aria-label="Slop Design home">
+          <img src="logo-white.svg" alt="Remostarts" />
+          <span class="brand-sep" aria-hidden="true"></span>
+          <span class="brand-name">Slop Design</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#catalog">Catalog</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#install">Install &amp; use</a>
+        </nav>
+        <a class="nav-github" href="https://github.com/Remostarts/slop-design" target="_blank" rel="noopener" aria-label="View Slop Design on GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <div class="badge"><span class="badge-dot" aria-hidden="true"></span> Design contract for AI agents</div>
+            <h1>Design before<br /><span class="text-brand">you build.</span></h1>
+            <p class="hero-sub">
+              245 anti-patterns to read before generating UI. A catalog of what not to build, a workflow
+              for what to build instead, and a gate that blocks delivery when the page still reads as a template.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#catalog">
+                Explore the catalog
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a class="btn" href="#workflow">See the five stages</a>
+            </div>
+            <p class="hero-note">
+              A knowledge base, not a scanner. Its operational half is
+              <a href="https://github.com/Remostarts/slop-audit" target="_blank" rel="noopener">slop-audit</a>.
+            </p>
+          </div>
+
+          <aside class="contract" aria-label="The contract at a glance">
+            <div class="contract-head">
+              <span class="mono">design-contract</span>
+              <span class="contract-ver mono">v3.5.0</span>
+            </div>
+            <dl class="contract-stats">
+              <div class="c-stat"><dt>Anti-patterns</dt><dd><span id="statTotal">245</span></dd></div>
+              <div class="c-stat"><dt>Categories</dt><dd>18</dd></div>
+              <div class="c-stat"><dt>Gate rules</dt><dd>38</dd></div>
+              <div class="c-stat"><dt>Workflow stages</dt><dd>5</dd></div>
+            </dl>
+            <div class="contract-surfaces">
+              <div class="surface-row">
+                <span class="surface-label">Rendered surface</span>
+                <span class="surface-meta mono">V · T · C · L · M · P · I · Q · X · A · D · S · R · B · F · DM</span>
+              </div>
+              <div class="surface-row">
+                <span class="surface-label">Source surface</span>
+                <span class="surface-meta mono">E1 – E58</span>
+              </div>
+              <div class="surface-row">
+                <span class="surface-label">Domain</span>
+                <span class="surface-meta mono">H1 – H18 · hospitality</span>
+              </div>
+            </div>
+            <p class="contract-foot">The catalog says what not to build. <code>design-spec.md</code> says how to build it.</p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Catalog -->
+      <section class="section" id="catalog">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="badge">The catalog</div>
+            <h2>245 patterns, <span class="text-brand">one contract</span></h2>
+            <p>Each pattern carries an ID, a detection rule, a correction principle and an evidence class. Search it, filter by surface or category, and open any pattern for the full rule.</p>
+          </div>
+
+          <div class="explorer">
+            <div class="explorer-bar">
+              <label class="search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                <input id="search" type="search" placeholder="Search patterns — try border radius, type scale, glass, E7…" aria-label="Search patterns" autocomplete="off" />
+                <button id="searchClear" type="button" class="search-clear" aria-label="Clear search" hidden>×</button>
+              </label>
+              <div class="surface-filter" role="group" aria-label="Filter by surface" id="surfaceFilter">
+                <button type="button" data-surface="all" aria-pressed="true">All surfaces</button>
+                <button type="button" data-surface="Rendered surface" aria-pressed="false">Render</button>
+                <button type="button" data-surface="Source surface" aria-pressed="false">Source</button>
+                <button type="button" data-surface="Domain" aria-pressed="false">Domain</button>
+              </div>
+            </div>
+
+            <div class="cat-chips" id="catChips" role="group" aria-label="Filter by category"></div>
+
+            <p class="result-meta" id="resultMeta" aria-live="polite">Loading catalog…</p>
+
+            <div class="pattern-grid" id="patternGrid"></div>
+
+            <div class="empty" id="emptyState" hidden>
+              <strong>No patterns match that search.</strong>
+              <span>Try a shorter keyword or reset the filters.</span>
+              <button class="btn" id="resetFilters" type="button">Reset filters</button>
+            </div>
+
+            <div class="load-more-wrap">
+              <button class="btn" id="loadMore" type="button" hidden>Show more patterns</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Workflow -->
+      <section class="section" id="workflow">
+        <div class="wrap">
+          <div class="section-head center">
+            <div class="badge">The five stages</div>
+            <h2>From brief to <span class="text-brand">delivery gate</span></h2>
+            <p><code>design-spec.md</code> carries the construction workflow, motion tokens, OKLCH colour rules, type roles and the pre-emit gate that blocks delivery.</p>
+          </div>
+
+          <ol class="stage-list">
+            <li class="card stage-card">
+              <span class="stage-num mono">01</span>
+              <div>
+                <h3>Brief — no code yet</h3>
+                <p>Decide what the page is for, who it is for and what its one visual anchor is. Generic layout reflexes are banned by default.</p>
+              </div>
+            </li>
+            <li class="card stage-card">
+              <span class="stage-num mono">02</span>
+              <div>
+                <h3>Constraints — tokens before components</h3>
+                <p>Pick spacing, motion, colour, type and detail tokens first. Components are built from those tokens, never the other way round.</p>
+              </div>
+            </li>
+            <li class="card stage-card">
+              <span class="stage-num mono">03</span>
+              <div>
+                <h3>Build</h3>
+                <p>Every decision is checked against the 245-pattern catalog while the markup is written — not after the page is finished.</p>
+              </div>
+            </li>
+            <li class="card stage-card">
+              <span class="stage-num mono">04</span>
+              <div>
+                <h3>Polish passes</h3>
+                <p>Hierarchy, rhythm, states, contrast and copy are tightened. Decorative borders, gradients and motion that carry no meaning are removed.</p>
+              </div>
+            </li>
+            <li class="card stage-card">
+              <span class="stage-num mono">05</span>
+              <div>
+                <h3>Gate — blocks delivery</h3>
+                <p>38 rules in three tiers, the ENERGY / RHYTHM / MOTION dials, a Design Read and a four-block PASS / FAIL Delivery Gate. A failed check blocks the output.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Install -->
+      <section class="section" id="install">
+        <div class="wrap install-grid">
+          <div>
+            <div class="badge">Install &amp; use</div>
+            <h2 class="install-title">Load it <span class="text-brand">before you generate</span></h2>
+            <ol class="check-list">
+              <li>Read <code>references/slop-patterns.md</code> and check each design decision against the catalog.</li>
+              <li>Read <code>references/design-spec.md</code> and follow the five stages.</li>
+              <li>Before delivery, run the pre-emit gate. A failed check blocks the output — it is not a suggestion.</li>
+            </ol>
+            <p class="fine-print">
+              Designing a hospitality or fine-dining venue? Also load the H1–H18 protocol.
+              For the other half of the loop, install
+              <a href="https://github.com/Remostarts/slop-audit" target="_blank" rel="noopener">slop-audit</a>
+              to detect and track slop in existing code.
+            </p>
+          </div>
+
+          <div class="code-stack">
+            <div class="code">
+              <div class="code-head">
+                <span>bash · manual install</span>
+                <button class="copy-btn" type="button" data-copy="install">Copy</button>
+              </div>
+              <pre id="code-install">git clone https://github.com/Remostarts/slop-design.git
+mkdir -p ~/.agents/skills/slop-design
+cp -R slop-design/SKILL.md slop-design/references slop-design/README.md ~/.agents/skills/slop-design/</pre>
+            </div>
+            <div class="code">
+              <div class="code-head">
+                <span>agent session</span>
+                <button class="copy-btn" type="button" data-copy="skill">Copy</button>
+              </div>
+              <pre id="code-skill">/skill slop-design</pre>
+            </div>
+            <p class="fine-print">
+              On Windows PowerShell the skill directory is <code>%USERPROFILE%\.agents\skills\slop-design</code>.
+              Or paste <code>prompt.md</code> into your agent and let it install the skill for you.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img src="logo-white.svg" alt="Remostarts" />
+            <p>Remostart · Software · AI · Talent · Growth</p>
+          </div>
+          <div class="footer-links">
+            <a href="https://github.com/Remostarts/slop-design" target="_blank" rel="noopener">GitHub repository</a>
+            <a href="https://github.com/Remostarts/slop-audit" target="_blank" rel="noopener">slop-audit</a>
+            <a href="https://www.remostart.app" target="_blank" rel="noopener">remostart.app</a>
+            <a href="#top">Back to top</a>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© <span id="year"></span> Remostarts. MIT License.</span>
+          <span>Slop Design — prevent it before the first line of markup.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Pattern detail dialog -->
+  <dialog class="sheet" id="patternDialog" aria-labelledby="dlgTitle">
+    <div class="sheet-inner">
+      <div class="sheet-head">
+        <div class="sheet-meta">
+          <span class="pid" id="dlgId">V1</span>
+          <span class="pcat" id="dlgCat"></span>
+        </div>
+        <button class="sheet-close" id="dlgClose" type="button" aria-label="Close pattern details">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <h3 class="sheet-title" id="dlgTitle"></h3>
+      <div class="sheet-body">
+        <div class="detail-block" id="blockTell">
+          <h4>Detection rule</h4>
+          <p id="dlgTell"></p>
+        </div>
+        <div class="detail-block" id="blockConf">
+          <h4>Evidence class</h4>
+          <p><span class="conf-chip" id="dlgConf"></span></p>
+        </div>
+        <div class="detail-block" id="blockFix">
+          <h4>Replacement principle</h4>
+          <p id="dlgFix"></p>
+        </div>
+        <div class="detail-block" id="blockCat">
+          <h4>Category</h4>
+          <p id="dlgCatBlurb"></p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="catalog.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
