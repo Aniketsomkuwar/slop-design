@@ -6,7 +6,7 @@ Design contract for AI agents: 245 anti-patterns to read before generating UI.
 
 Generated interfaces converge. The same card grid, the same violet gradient, the same three-icon feature row. This skill is the reference that stops it before the first line of markup: a catalog of what not to build, a workflow for what to build instead, and a gate that blocks delivery when the page still reads as a template.
 
-It is a knowledge base, not a scanner. [slop-audit](https://github.com/Aniketsomkuwar/slop-audit) is the operational half.
+It is a knowledge base, not a scanner. [slop-audit](https://github.com/Remostarts/slop-audit) is the operational half.
 
 ## What it covers
 
@@ -47,7 +47,7 @@ Paste [`prompt.md`](prompt.md). It detects the OS, asks where skills live, copie
 ### Manually
 
 ```bash
-git clone https://github.com/Aniketsomkuwar/slop-design.git
+git clone https://github.com/Remostarts/slop-design.git
 mkdir -p ~/.agents/skills/slop-design
 cp -R slop-design/SKILL.md slop-design/references slop-design/README.md ~/.agents/skills/slop-design/
 ```
@@ -72,7 +72,7 @@ For a luxury hospitality or fine-dining target, also read the H1-H18 protocol. T
 
 ## The pair
 
-[slop-audit](https://github.com/Aniketsomkuwar/slop-audit) detects and tracks slop in existing code. This repo prevents it. Install both if you want the full loop: design before, audit after.
+[slop-audit](https://github.com/Remostarts/slop-audit) detects and tracks slop in existing code. This repo prevents it. Install both if you want the full loop: design before, audit after.
 
 Each repo is self-contained. A few references are byte-identical between them so either can be installed alone.
 
@@ -84,7 +84,7 @@ Each repo is self-contained. A few references are byte-identical between them so
 
 ## Credits and lineage
 
-Created by Aniket Somkuwar. Integrates slop patterns from `miqdadbadjuber/anti-slop`, `discountry/ritmex-skills` (anti-ui-slop), and the motion principles popularised by Emil Kowalski: transform/opacity only, named transitions, duration scaled to distance and frequency.
+Built by Remostarts. Integrates slop patterns from `miqdadbadjuber/anti-slop`, `discountry/ritmex-skills` (anti-ui-slop), and the motion principles popularised by Emil Kowalski: transform/opacity only, named transitions, duration scaled to distance and frequency.
 
 v3.5.0 extends the source-code catalog with material from `Vanszs/Anti-AI-UI` (MIT), `design-taste-frontend`, `emilkowalski/skills`, `impeccable` (Apache 2.0) and `leeskills` (MIT): the E category, A9-A16, and the evidence-class and completion-rule discipline.
 
@@ -97,3 +97,11 @@ v3.7.0 adapts the five direction lines (Product, Character, World, Moments, Sign
 ## Version
 
 3.7.0. The skill frontmatter is the source of truth.
+
+
+## Support & Contributing
+
+Maintained by **Remostarts** under the [MIT License](LICENSE).
+
+- **Issues & Feature Requests:** Open an issue in the [Remostarts/slop-design](https://github.com/Remostarts/slop-design/issues) repository.
+- **Contributions:** Pull requests are welcome.
