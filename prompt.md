@@ -25,7 +25,7 @@ If the target already exists, stop and ask whether to update it in place. Do not
 Clone to a temporary directory, not into the target:
 
 ```bash
-git clone https://github.com/Aniketsomkuwar/slop-design.git /tmp/slop-design
+git clone https://github.com/Remostarts/slop-design.git /tmp/slop-design
 ```
 
 If git is unavailable, download the repository zip and extract it.
@@ -63,7 +63,7 @@ If a check fails, report it and stop. Do not patch the skill to make it pass.
 `slop-design` prevents slop; `slop-audit` detects it. If the user wants both, repeat these steps for:
 
 ```bash
-git clone https://github.com/Aniketsomkuwar/slop-audit.git
+git clone https://github.com/Remostarts/slop-audit.git
 ```
 
 Target: `~/.agents/skills/slop-audit`.
